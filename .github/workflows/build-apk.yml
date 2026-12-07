@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract Flutter project
         run: |
-          unzip -q makharij_app.zip -d project
+          unzip -q makharijul_huruf_premium_github (1).zip -d project
           PROJECT_DIR=$(find project -name pubspec.yaml -printf '%h\n' | head -n 1)
           if [ -z "$PROJECT_DIR" ]; then
             echo "pubspec.yaml tidak ditemukan"
